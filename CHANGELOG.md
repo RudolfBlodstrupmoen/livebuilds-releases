@@ -1,6 +1,16 @@
 # LiveBuilds Changelog
 
-Official Website: [https://livebuilds.lol](https://livebuilds.lol) · Web Patch Notes: [https://livebuilds.lol/patch-notes/](https://livebuilds.lol/patch-notes/) · Latest Release: [Download v1.0.8-beta](https://github.com/RudolfBlodstrupmoen/livebuilds-releases/releases/latest)
+Official Website: [https://livebuilds.lol](https://livebuilds.lol) · Web Patch Notes: [https://livebuilds.lol/patch-notes/](https://livebuilds.lol/patch-notes/) · Latest Release: [Download Latest](https://github.com/RudolfBlodstrupmoen/livebuilds-releases/releases/latest)
+
+---
+
+## v1.0.9-beta — 2026-12-12 (LoL Patch 16.24)
+
+**Multilingual tank accuracy, reliable slow-close Augment locking, and cleaner reroll reads**
+
+- **Fixed:** Multilingual tank archetype accuracy: Fixed compound labels like AP-tank and non-English enemy phrases (e.g. mot AP-poke) so pure tank builds with 0 AP always keep frontline items ahead of offensive AP items.
+- **Fixed:** Reliable slow-close Augment locking: Extended the armed card-selection commit window from 4s to 7s when no conflicting click occurs, so slow modal closes lock cleanly without stalling pre-warming.
+- **Improved:** Cleaner post-reroll card recognition: Added a short 400ms settle debounce on rerolled slots and required stronger confirmation for fallback matches to prevent mid-flip ghost reads.
 
 ---
 
