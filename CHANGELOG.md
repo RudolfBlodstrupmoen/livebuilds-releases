@@ -1,0 +1,57 @@
+# LiveBuilds Changelog
+
+Official Website: [https://livebuilds.lol](https://livebuilds.lol) · Web Patch Notes: [https://livebuilds.lol/patch-notes/](https://livebuilds.lol/patch-notes/) · Latest Release: [Download v1.0.8-beta](https://github.com/RudolfBlodstrupmoen/livebuilds-releases/releases/latest)
+
+---
+
+## v1.0.8-beta — 2026-12-12 (LoL Patch 16.24)
+
+**Instant ARAM shop feel, unified off-meta intelligence, and full mode awareness**
+
+- **Improved:** Faster ARAM shop flow: Added smart alive and death pre-warming so build updates often sit ready the second you press P, plus mid-flight protection that strips items and boots you already purchased.
+- **New:** Unified custom builds & converters: Locked build directives now guide both items and Augment cards together, with much stronger support for converter augments like ADAPt and escAPADe (Manamune, Spear of Shojin, Hubris, Eclipse).
+- **New:** True game mode separation: Summoner's Rift, Classic ARAM, and ARAM Mayhem now run dedicated map legality and coaching rules, powered by an automated patch 16.24.1 truth table.
+- **Fixed:** Sharper build accuracy: Fixed false enchanter tags on self-shield champions, false crit threats from single-Collector lethality builds, double-mana crowding on mages, passive AP/Armor stat distortion, and Infinity Edge crit follow-ups.
+- **Improved:** Cleaner HUD & overlay: Added a one-line reasoning bar and directive badge to the Monitor 1 shop strip, fixed refresh flashing, restored the 3rd queued item on Monitor 2, fixed Augment card chip clipping, and upgraded Augment math to curved Riot stat scaling.
+
+---
+
+## v1.0.7-beta — 2026-12-12 (LoL Patch 16.24)
+
+**18-language support, searchable language switcher, and localization polish**
+
+- **New:** Added 18-language support with a searchable language switcher in the desktop app title bar.
+- **New:** Added crisp flag icons and instant live switching across the dashboard, overlays, dialogs, and tray menu.
+- **Improved:** Added direct access to the LiveBuilds Privacy Policy from Settings.
+- **Fixed:** General stability, readability, and localization polish across match summaries and dialogs.
+
+---
+
+## v1.0.6-beta — 2026-12-11 (LoL Patch 16.24)
+
+**Refreshed visual identity and sharper in-game legibility**
+
+- **New:** Introduced the refreshed LiveBuilds visual identity across the desktop app and in-game overlays.
+- **Improved:** Updated app, taskbar, tray, and installer icons to match the new LiveBuilds emblem.
+- **Improved:** Improved in-game Shop HUD and live adaptation badge legibility during busy matches.
+
+---
+
+## v1.0.5-beta — 2026-12-11 (LoL Patch 16.24)
+
+**Smoother onboarding and background stability**
+
+- **New:** Added streamlined closed-beta activation on startup.
+- **Improved:** Improved background diagnostics and log cleanup to keep the app lightweight.
+- **Fixed:** General stability improvements across long sessions.
+
+---
+
+## v1.0.4-beta — 2026-12-09 (LoL Patch 16.24)
+
+**Sharper mid-game adaptation and ARAM Mayhem polish**
+
+- **New:** Added clearer visual context for augment and item synergy choices in fountain.
+- **Improved:** Sharper mid-game adaptation to enemy threats and improved team awareness.
+- **Improved:** Cleaner live overlay feedback and ARAM Mayhem polish.
+- **Fixed:** Resolved rare overlay positioning quirks across display scaling setups.
