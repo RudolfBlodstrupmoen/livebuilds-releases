@@ -4,6 +4,20 @@ Official Website: [https://livebuilds.lol](https://livebuilds.lol) · Web Patch 
 
 ---
 
+## v1.5.0-beta — 2026-12-13 (LoL Patch 16.24)
+
+**Patch 26.24 Augment Intelligence, Hard Trap Vetoes, Exodia Bridges, and 5.00 AS Cap Fix**
+
+Full Illustrated Patch Notes: [livebuilds.lol/patch-notes/v1.5.0-beta/](https://livebuilds.lol/patch-notes/v1.5.0-beta/) · LoL Patch Sync: [livebuilds.lol/lol-patch/16-24/](https://livebuilds.lol/lol-patch/16-24/) · Augments: [livebuilds.lol/augments/](https://livebuilds.lol/augments/)
+
+- **New:** Added mode-aware Attack Speed cap math (5.00 in ARAM Mayhem, 3.003 standard, 1.50 on Zeri), scaling melee aura estimates (15 at Lvl 1 up to 25 at Lvl 18), Semi-Unique Tear stacking rules after transformation, and Icathia's Fall double Immolate support.
+- **New:** Added deterministic trap vetoes with Stealth Carbon Coral warnings for Draw Your Sword (Miss Fortune, Smolder, late Kayle, Runaan's owners), Back To Basics (shapeshifters and ult-core kits), Glass Cannon (ranged and Warmog's or Moonstone users), Can't Touch This (channeled ults), Big Shot (on-hit carries), Purist - Caster (auto-attackers outside the whitelist), Tickle Monster, and Arcane Axiom (Shyvana).
+- **Improved:** Added live state mutations when rule-bending augments lock: Draw Your Sword unlocks melee bruiser items and boosts Scopiest/Scopier/Scoped Weapons while blocking Runaan's Hurricane; ADAPt and escAPADe refine cross-stat bridges and block Seraph's Embrace under escAPADe; One Hit Wonder disables Attack Speed and Ability Haste saturation penalties.
+- **Improved:** Added seven verified Exodia chains and item bridge guards, including Apex Inventor 50 percent item cooldown reduction, Ethereal Weapon with Dusk and Dawn, Weapon of Destiny Slot-1 raw-stat protection, naked Slot-1 Runaan's guard, and Circle of Death item bug blocks (Riftmaker on Vladimir and Rylai's on Nunu).
+- **Fixed:** Added Round 1-4 scaling curves (decaying slow quests in Round 3-4 while boosting instant completions like Wooglet's Witchcap and Icathia's Fall), Command Line weakest-slot hints, and concise tactical micro-tips.
+
+---
+
 ## v1.4.0-beta — 2026-12-13 (LoL Patch 16.24)
 
 **Smarter Enemy Resistance Math, Crit Build-Identity Protection, and Live Spell-Augment Detection**
