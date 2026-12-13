@@ -4,6 +4,20 @@ Official Website: [https://livebuilds.lol](https://livebuilds.lol) · Web Patch 
 
 ---
 
+## v1.4.0-beta — 2026-12-13 (LoL Patch 16.24)
+
+**Smarter Enemy Resistance Math, Crit Build-Identity Protection, and Live Spell-Augment Detection**
+
+Full Illustrated Patch Notes: [livebuilds.lol/patch-notes/v1.4.0-beta/](https://livebuilds.lol/patch-notes/v1.4.0-beta/) · LoL Patch Sync: [livebuilds.lol/lol-patch/16-24/](https://livebuilds.lol/lol-patch/16-24/) · Augments: [livebuilds.lol/augments/](https://livebuilds.lol/augments/)
+
+- **New:** Added live enemy bonus resistance tracking, verified healing-source detection, true item-adjusted damage splits, build-identity locking, and Port 2999 spell-augment detection (such as Clown College Deceive).
+- **Improved:** Calibrated armor and magic penetration recommendations against zero-resist lobbies so early Lord Dominik's Regards and Void Staff no longer outrank flat damage or Mortal Reminder when enemies build no resistances.
+- **Improved:** Added committed AD crit build-identity protection and Attack Speed cap awareness (above 2.50 AS), preventing on-hit augments like Mystic Punch from pulling crit builds into Nashor's Tooth, Morellonomicon, or Guinsoo's Rageblade while strengthening Runaan's Hurricane synergy.
+- **Fixed:** Enforced full Lifeline item exclusivity (blocking Maw of Malmortius when Immortal Shieldbow is owned), added Kaenic Rookern coverage against heavy AP burst, and added a survival gate that blocks risky offensive pivots when dying heavily or holding defensive components.
+- **Fixed:** Refined augment card tie-breaking (prioritizing permanent range like Scopier Weapons and flagging Still Here against heavy burst), fixed Solo-Melee ally counting, prevented stale patch balance modifiers, tightened OCR fallback matching, and added completed enemy items to match diagnostic logs.
+
+---
+
 ## v1.3.0-beta — 2026-12-13 (LoL Patch 16.24)
 
 **Redesigned Stealth Carbon Desktop Home, Live & Overlay Hub, and Full 18-Locale Audits**
@@ -11,7 +25,7 @@ Official Website: [https://livebuilds.lol](https://livebuilds.lol) · Web Patch 
 Full Illustrated Patch Notes: [livebuilds.lol/patch-notes/v1.3.0-beta/](https://livebuilds.lol/patch-notes/v1.3.0-beta/) · LoL Patch Sync: [livebuilds.lol/lol-patch/16-24/](https://livebuilds.lol/lol-patch/16-24/) · Augments: [livebuilds.lol/augments/](https://livebuilds.lol/augments/)
 
 - **New:** Rebuilt the desktop home window in Stealth Carbon and Prismatic Pulse with a 56px top command bar (Match History, Live & Overlay, Settings), live Port 2999 readiness indicator, and a clean bottom telemetry footer.
-- **New:** Added instant match history search, Season Pulse winrate dial, masked champion hero headers, framed 3x2 Final Build item tiles, 2x2 Augment cards, unified tabular-nums KPI strip, and a Prismatic post-game AI Strategist audit card.
+- **New:** Added instant match history search, Season Pulse W-L ring, masked champion hero headers, framed 3x2 Final Build item tiles, 2x2 Augment cards, unified tabular-nums KPI strip, and a Prismatic post-game AI Strategist audit card.
 - **New:** Added the dedicated Live & Overlay tab featuring live Riot Client and Port 2999 readiness, hotkey reference, 1-click overlay testing, position and scale reset, and an interactive overlay preview.
 - **Improved:** Left-aligned the AI STRATEGIST callout across both the in-game overlay and post-game view, added double-punctuation cleanup (such as BONK!. to BONK!), and localized post-game audit breakdowns across all 18 languages.
 - **Fixed:** Eliminated Qt stylesheet parse warnings, fixed ampersand button labels, and positioned the status popover cleanly below the top command bar.
