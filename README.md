@@ -5,7 +5,7 @@
 Official Windows distribution and public changelog repository for **LiveBuilds** — a transparent, fact-based adaptive item and augment companion for League of Legends.
 
 - **Official Website & Overview:** [https://livebuilds.lol](https://livebuilds.lol)
-- **Download Latest Windows Installer (v1.0.9-beta):** [LiveBuilds_Setup.exe (Latest Release)](https://github.com/RudolfBlodstrupmoen/livebuilds-releases/releases/latest)
+- **Download Latest Windows Installer (v1.1.0-beta):** [LiveBuilds_Setup.exe (Latest Release)](https://github.com/RudolfBlodstrupmoen/livebuilds-releases/releases/latest)
 - **Full Patch Notes:** [CHANGELOG.md](./CHANGELOG.md) · [livebuilds.lol/patch-notes/](https://livebuilds.lol/patch-notes/)
 
 > **Note:** This repository hosts official Windows installer releases, SHA-256 checksums, and public patch notes only. It contains no source code.
@@ -43,9 +43,9 @@ certutil -hashfile LiveBuilds_Setup.exe SHA256
 Get-FileHash .\LiveBuilds_Setup.exe -Algorithm SHA256
 ```
 
-**Latest Release (`v1.0.9-beta`) SHA-256:**
+**Latest Release (`v1.1.0-beta`) SHA-256:**
 ```text
-69c0dbf348d0c7375b9fc14f199c5dccc7da589e9b89e7e75efdcaead170ab30
+f7603cbb641e28ae8330701587695671c16219308bc4c870a6f8ce0f8ea25e9b
 ```
 
 ---

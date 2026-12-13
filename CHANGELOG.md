@@ -4,6 +4,17 @@ Official Website: [https://livebuilds.lol](https://livebuilds.lol) · Web Patch 
 
 ---
 
+## v1.1.0-beta — 2026-12-13 (LoL Patch 16.24)
+
+**Streamlined Settings, zero-config Riot Client detection, and sharper ARAM Mayhem build and augment accuracy**
+
+- **New:** Streamlined Settings window: Removed audio cues and diagnostic clutter, merged privacy toggles into one control, and added automatic League folder and language detection through the Riot Client.
+- **Improved:** Sharper bruiser, tank, and on-hit recommendations: Better handles single-hit empowered builds versus multi-hit armor shred, Urgot Purge synergy, Atma's Reckoning HP-bruiser capstones, and true enemy item-gold threat tracking.
+- **Fixed:** More accurate Augment Cards: Fixed AD-to-Attack Speed conversion evaluations, prioritized your active build plan for shared components, localized mid-match slot updates, and preserved Q/W/E/R ability labels in augment tooltips.
+- **Fixed:** Smoother in-game detection: Opening the Item Shop no longer interrupts active Augment Cards, Summoner's Rift role-quest boots are preserved properly, unsupported modes like TFT and Spectator are safely ignored, and end-of-game detection is instant with cleaner match stats.
+
+---
+
 ## v1.0.9-beta — 2026-12-12 (LoL Patch 16.24)
 
 **Multilingual tank accuracy, reliable slow-close Augment locking, and cleaner reroll reads**
