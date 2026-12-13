@@ -4,6 +4,19 @@ Official Website: [https://livebuilds.lol](https://livebuilds.lol) · Web Patch 
 
 ---
 
+## v1.2.0-beta — 2026-12-13 (LoL Patch 16.24)
+
+**Stealth Carbon & Prismatic Pulse redesign with custom overlay frame, Satin Pearl logo, and unified typography**
+
+Full Illustrated Patch Notes: [livebuilds.lol/patch-notes/v1.2.0-beta/](https://livebuilds.lol/patch-notes/v1.2.0-beta/) · LoL Patch Sync: [livebuilds.lol/lol-patch/16-24/](https://livebuilds.lol/lol-patch/16-24/) · Augments: [livebuilds.lol/augments/](https://livebuilds.lol/augments/)
+
+- **New:** Full Stealth Carbon & Prismatic Pulse redesign: Every desktop window, dialog, overlay, and settings view now shares the calm carbon palette (#0B0C10 / #13151A / #1B1D23) with crisp cyan primary actions and calibrated semantic pills matching livebuilds.lol.
+- **New:** Signature Prismatic overlay frame & AI Strategist callout: The in-game overlay now renders a razor-sharp anti-aliased 1.5px iridescent Prismatic border and a recessed AI Strategist panel with a curved Prismatic Violet accent.
+- **Improved:** New Satin Pearl Dual-Facet LB logo & unified typography: Rolled out the redesigned octagon monogram across the window icon, system tray, and installer alongside Plus Jakarta Sans headings, Inter UI text, and tabular JetBrains Mono readouts.
+- **Improved:** Refined readability & contrast: Replaced legacy dark-blue surfaces and gold-first chrome with anti-halation off-white text, recessed segmented controls, and high-contrast augment rarity pills.
+
+---
+
 ## v1.1.0-beta — 2026-12-13 (LoL Patch 16.24)
 
 **Streamlined Settings, zero-config Riot Client detection, and sharper ARAM Mayhem build and augment accuracy**
