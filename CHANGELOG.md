@@ -8,7 +8,7 @@ Official Website: [https://livebuilds.lol](https://livebuilds.lol) · Web Patch 
 
 **Streamlined Settings, zero-config Riot Client detection, and sharper ARAM Mayhem build and augment accuracy**
 
-Full Illustrated Patch Notes: [livebuilds.lol/patch-notes/v1.1.0-beta/](https://livebuilds.lol/patch-notes/v1.1.0-beta/)
+Full Illustrated Patch Notes: [livebuilds.lol/patch-notes/v1.1.0-beta/](https://livebuilds.lol/patch-notes/v1.1.0-beta/) · LoL Patch Sync: [livebuilds.lol/lol-patch/16-24/](https://livebuilds.lol/lol-patch/16-24/) · Augments: [livebuilds.lol/augments/](https://livebuilds.lol/augments/)
 
 - **New:** Streamlined Settings window: Removed audio cues and diagnostic clutter, merged privacy toggles into one control, and added automatic League folder and language detection through the Riot Client.
 - **Improved:** Sharper bruiser, tank, and on-hit recommendations: Better handles single-hit empowered builds versus multi-hit armor shred, Urgot Purge synergy, Atma's Reckoning HP-bruiser capstones, and true enemy item-gold threat tracking.
@@ -21,7 +21,7 @@ Full Illustrated Patch Notes: [livebuilds.lol/patch-notes/v1.1.0-beta/](https://
 
 **Multilingual tank accuracy, reliable slow-close Augment locking, and cleaner reroll reads**
 
-Full Illustrated Patch Notes: [livebuilds.lol/patch-notes/v1.0.9-beta/](https://livebuilds.lol/patch-notes/v1.0.9-beta/)
+Full Illustrated Patch Notes: [livebuilds.lol/patch-notes/v1.0.9-beta/](https://livebuilds.lol/patch-notes/v1.0.9-beta/) · LoL Patch Sync: [livebuilds.lol/lol-patch/16-24/](https://livebuilds.lol/lol-patch/16-24/) · Augments: [livebuilds.lol/augments/](https://livebuilds.lol/augments/)
 
 - **Fixed:** Multilingual tank archetype accuracy: Fixed compound labels like AP-tank and non-English enemy phrases (e.g. mot AP-poke) so pure tank builds with 0 AP always keep frontline items ahead of offensive AP items.
 - **Fixed:** Reliable slow-close Augment locking: Extended the armed card-selection commit window from 4s to 7s when no conflicting click occurs, so slow modal closes lock cleanly without stalling pre-warming.
@@ -33,7 +33,7 @@ Full Illustrated Patch Notes: [livebuilds.lol/patch-notes/v1.0.9-beta/](https://
 
 **Instant ARAM shop feel, unified off-meta intelligence, and full mode awareness**
 
-Full Illustrated Patch Notes: [livebuilds.lol/patch-notes/v1.0.8-beta/](https://livebuilds.lol/patch-notes/v1.0.8-beta/)
+Full Illustrated Patch Notes: [livebuilds.lol/patch-notes/v1.0.8-beta/](https://livebuilds.lol/patch-notes/v1.0.8-beta/) · LoL Patch Sync: [livebuilds.lol/lol-patch/16-24/](https://livebuilds.lol/lol-patch/16-24/) · Augments: [livebuilds.lol/augments/](https://livebuilds.lol/augments/)
 
 - **Improved:** Faster ARAM shop flow: Added smart alive and death pre-warming so build updates often sit ready the second you press P, plus mid-flight protection that strips items and boots you already purchased.
 - **New:** Unified custom builds & converters: Locked build directives now guide both items and Augment cards together, with much stronger support for converter augments like ADAPt and escAPADe (Manamune, Spear of Shojin, Hubris, Eclipse).
@@ -47,7 +47,7 @@ Full Illustrated Patch Notes: [livebuilds.lol/patch-notes/v1.0.8-beta/](https://
 
 **18-language support, searchable language switcher, and localization polish**
 
-Full Illustrated Patch Notes: [livebuilds.lol/patch-notes/v1.0.7-beta/](https://livebuilds.lol/patch-notes/v1.0.7-beta/)
+Full Illustrated Patch Notes: [livebuilds.lol/patch-notes/v1.0.7-beta/](https://livebuilds.lol/patch-notes/v1.0.7-beta/) · LoL Patch Sync: [livebuilds.lol/lol-patch/16-24/](https://livebuilds.lol/lol-patch/16-24/) · Augments: [livebuilds.lol/augments/](https://livebuilds.lol/augments/)
 
 - **New:** Added 18-language support with a searchable language switcher in the desktop app title bar.
 - **New:** Added crisp flag icons and instant live switching across the dashboard, overlays, dialogs, and tray menu.
@@ -60,7 +60,7 @@ Full Illustrated Patch Notes: [livebuilds.lol/patch-notes/v1.0.7-beta/](https://
 
 **Refreshed visual identity and sharper in-game legibility**
 
-Full Illustrated Patch Notes: [livebuilds.lol/patch-notes/v1.0.6-beta/](https://livebuilds.lol/patch-notes/v1.0.6-beta/)
+Full Illustrated Patch Notes: [livebuilds.lol/patch-notes/v1.0.6-beta/](https://livebuilds.lol/patch-notes/v1.0.6-beta/) · LoL Patch Sync: [livebuilds.lol/lol-patch/16-24/](https://livebuilds.lol/lol-patch/16-24/) · Augments: [livebuilds.lol/augments/](https://livebuilds.lol/augments/)
 
 - **New:** Introduced the refreshed LiveBuilds visual identity across the desktop app and in-game overlays.
 - **Improved:** Updated app, taskbar, tray, and installer icons to match the new LiveBuilds emblem.
@@ -72,7 +72,7 @@ Full Illustrated Patch Notes: [livebuilds.lol/patch-notes/v1.0.6-beta/](https://
 
 **Smoother onboarding and background stability**
 
-Full Illustrated Patch Notes: [livebuilds.lol/patch-notes/v1.0.5-beta/](https://livebuilds.lol/patch-notes/v1.0.5-beta/)
+Full Illustrated Patch Notes: [livebuilds.lol/patch-notes/v1.0.5-beta/](https://livebuilds.lol/patch-notes/v1.0.5-beta/) · LoL Patch Sync: [livebuilds.lol/lol-patch/16-24/](https://livebuilds.lol/lol-patch/16-24/) · Augments: [livebuilds.lol/augments/](https://livebuilds.lol/augments/)
 
 - **New:** Added streamlined closed-beta activation on startup.
 - **Improved:** Improved background diagnostics and log cleanup to keep the app lightweight.
@@ -84,7 +84,7 @@ Full Illustrated Patch Notes: [livebuilds.lol/patch-notes/v1.0.5-beta/](https://
 
 **Sharper mid-game adaptation and ARAM Mayhem polish**
 
-Full Illustrated Patch Notes: [livebuilds.lol/patch-notes/v1.0.4-beta/](https://livebuilds.lol/patch-notes/v1.0.4-beta/)
+Full Illustrated Patch Notes: [livebuilds.lol/patch-notes/v1.0.4-beta/](https://livebuilds.lol/patch-notes/v1.0.4-beta/) · LoL Patch Sync: [livebuilds.lol/lol-patch/16-24/](https://livebuilds.lol/lol-patch/16-24/) · Augments: [livebuilds.lol/augments/](https://livebuilds.lol/augments/)
 
 - **New:** Added clearer visual context for augment and item synergy choices in fountain.
 - **Improved:** Sharper mid-game adaptation to enemy threats and improved team awareness.
