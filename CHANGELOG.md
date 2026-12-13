@@ -4,6 +4,20 @@ Official Website: [https://livebuilds.lol](https://livebuilds.lol) · Web Patch 
 
 ---
 
+## v1.3.0-beta — 2026-12-13 (LoL Patch 16.24)
+
+**Redesigned Stealth Carbon Desktop Home, Live & Overlay Hub, and Full 18-Locale Audits**
+
+Full Illustrated Patch Notes: [livebuilds.lol/patch-notes/v1.3.0-beta/](https://livebuilds.lol/patch-notes/v1.3.0-beta/) · LoL Patch Sync: [livebuilds.lol/lol-patch/16-24/](https://livebuilds.lol/lol-patch/16-24/) · Augments: [livebuilds.lol/augments/](https://livebuilds.lol/augments/)
+
+- **New:** Rebuilt the desktop home window in Stealth Carbon and Prismatic Pulse with a 56px top command bar (Match History, Live & Overlay, Settings), live Port 2999 readiness indicator, and a clean bottom telemetry footer.
+- **New:** Added instant match history search, Season Pulse winrate dial, masked champion hero headers, framed 3x2 Final Build item tiles, 2x2 Augment cards, unified tabular-nums KPI strip, and a Prismatic post-game AI Strategist audit card.
+- **New:** Added the dedicated Live & Overlay tab featuring live Riot Client and Port 2999 readiness, hotkey reference, 1-click overlay testing, position and scale reset, and an interactive overlay preview.
+- **Improved:** Left-aligned the AI STRATEGIST callout across both the in-game overlay and post-game view, added double-punctuation cleanup (such as BONK!. to BONK!), and localized post-game audit breakdowns across all 18 languages.
+- **Fixed:** Eliminated Qt stylesheet parse warnings, fixed ampersand button labels, and positioned the status popover cleanly below the top command bar.
+
+---
+
 ## v1.2.0-beta — 2026-12-13 (LoL Patch 16.24)
 
 **Stealth Carbon & Prismatic Pulse redesign with custom overlay frame, Satin Pearl logo, and unified typography**
