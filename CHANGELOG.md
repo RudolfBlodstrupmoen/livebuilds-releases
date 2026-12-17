@@ -4,6 +4,88 @@ Official Website: [https://livebuilds.lol](https://livebuilds.lol) · Web Patch 
 
 ---
 
+## v1.6.4-beta — 2026-12-16 (LoL Patch 26.23)
+
+**Cleaner Per-Match Diagnostics and Reduced Local Disk Footprint**
+
+Full Illustrated Patch Notes: [livebuilds.lol/patch-notes/v1.6.4-beta/](https://livebuilds.lol/patch-notes/v1.6.4-beta/) · LoL Patch Sync: [livebuilds.lol/lol-patch/26-23/](https://livebuilds.lol/lol-patch/26-23/) · Augments: [livebuilds.lol/augments/](https://livebuilds.lol/augments/)
+
+- **Improved:** Replaced accumulating startup session folders with a single rolling pre-match folder so idle launches never clutter disk storage.
+- **Improved:** Organized live match diagnostics into clean champion-and-date folders as soon as a match starts, keeping recent matches easy to locate.
+- **Fixed:** Improved startup log cleanup resilience when restarting the app quickly on Windows.
+
+---
+
+## v1.6.3-beta — 2026-12-16 (LoL Patch 26.23)
+
+**Sharper Augment and Item Coverage, Cleaner Diagnostics, and Reliability Fixes**
+
+Full Illustrated Patch Notes: [livebuilds.lol/patch-notes/v1.6.3-beta/](https://livebuilds.lol/patch-notes/v1.6.3-beta/) · LoL Patch Sync: [livebuilds.lol/lol-patch/26-23/](https://livebuilds.lol/lol-patch/26-23/) · Augments: [livebuilds.lol/augments/](https://livebuilds.lol/augments/)
+
+- **Improved:** Expanded playmaker, dive, defensive, utility, and early-economy augment evaluations across all 173 ARAM Mayhem champions while preserving strict anti-synergy trap vetoes.
+- **Improved:** Refined item recommendations for shield-breaking, ally-comp support items, magic-resist shred, anti-kite slows, and damage-over-time matchups.
+- **Fixed:** Resolved an item catalog leak and improved match diagnostics upload reliability with automatic startup retry and accurate version reporting.
+- **New:** Added lightweight augment offer coverage tracking to help spot under-recommended cards across patches.
+
+---
+
+## v1.6.2-beta — 2026-12-16 (LoL Patch 26.23)
+
+**3-Pillar Adaptive Learning, Cleaner Augment Locking, and Live Data Sync**
+
+Full Illustrated Patch Notes: [livebuilds.lol/patch-notes/v1.6.2-beta/](https://livebuilds.lol/patch-notes/v1.6.2-beta/) · LoL Patch Sync: [livebuilds.lol/lol-patch/26-23/](https://livebuilds.lol/lol-patch/26-23/) · Augments: [livebuilds.lol/augments/](https://livebuilds.lol/augments/)
+
+- **New:** Added a compact live patch-data status indicator with one-click refresh so item and augment facts stay current automatically.
+- **Improved:** Upgraded post-match learning across Champion Select, Augment Cards, and Item Recommendations with automatic remake and grief-build filtering.
+- **Improved:** Distinguished team-wide Armor and Magic Resist shred from personal percentage penetration, prevented duplicate Grievous Wounds picks, and blocked marksman Crit items on full Tank builds.
+- **Fixed:** Strengthened item-shop occlusion and level slot-cap checks so shop text never triggers false augment cards or rolls back locked augments.
+- **Fixed:** Improved 1440p overlay sizing, tightened stale directive auto-clearing, reduced redundant pre-warm updates, and added automatic 10-match log rotation with permanent match history.
+
+---
+
+## v1.6.1-beta — 2026-12-14 (LoL Patch 26.23)
+
+**Faster Failover, Smarter Core-Synergy Guards, and Cleaner Augment Locking**
+
+Full Illustrated Patch Notes: [livebuilds.lol/patch-notes/v1.6.1-beta/](https://livebuilds.lol/patch-notes/v1.6.1-beta/) · LoL Patch Sync: [livebuilds.lol/lol-patch/26-23/](https://livebuilds.lol/lol-patch/26-23/) · Augments: [livebuilds.lol/augments/](https://livebuilds.lol/augments/)
+
+- **New:** Added automatic clearing and a one-click reset button whenever an active Full AP or Full AD build override conflicts with your completed items.
+- **Improved:** Added fast automatic failover and brief retry cooldowns during temporary cloud advisor outages so recommendations stay responsive across entire matches.
+- **Improved:** Upgraded Tooth Fairy and Armor Penetration scaling against armored tank lobbies so multi-target carries and physical burst items rank accurately.
+- **Improved:** Tightened core-synergy scoring for Tank engines and zero-Crit On-Hit marksmen, plus improved Card Overlay verdict accuracy and chip clarity.
+- **Fixed:** Paused augment detection and lock rollbacks while the item shop is open or closing so shop prices can no longer overwrite a locked augment.
+- **Fixed:** Filtered non-selectable tokens from post-match augment summaries, preserved player details in diagnostic reports, and clamped the Shop HUD cleanly inside the bottom screen edge.
+
+---
+
+## v1.6.0-beta — 2026-12-14 (LoL Patch 26.23)
+
+**Multiplicative Core-Engine Synergy, 43 High-Roll Blueprints, and Full 18-Language Support**
+
+Full Illustrated Patch Notes: [livebuilds.lol/patch-notes/v1.6.0-beta/](https://livebuilds.lol/patch-notes/v1.6.0-beta/) · LoL Patch Sync: [livebuilds.lol/lol-patch/26-23/](https://livebuilds.lol/lol-patch/26-23/) · Augments: [livebuilds.lol/augments/](https://livebuilds.lol/augments/)
+
+- **New:** Added 43 verified ARAM Mayhem High-Roll Blueprints with strict round and lobby entry gates so off-meta pivots only unlock when the right augment and matchup align.
+- **New:** Added live mathematical Breakpoint progress pills, concise execution micro-tips, and a 6-item Stat Anvil Forge priority advisor with optional late-game boot-sell guidance.
+- **New:** Added full 18-language localization coverage for every new Blueprint micro-tip, trap warning, Breakpoint label, and Forge priority message.
+- **Improved:** Upgraded item ranking to a multiplicative Core-Engine Synergy gate so defensive counterplay always feeds your champion's active build instead of leaking pure tank items onto carries, mages, or assassins.
+- **Improved:** Added Hubris, Rite Of Ruin, and Sword of Blossoming Dawn to the Patch 16.24 ARAM Mayhem catalog and upgraded Weapon of Destiny first-item prioritization.
+- **Fixed:** Added hard trap vetoes for Protein Shake on Dr. Mundo, Marksmage on Katarina, Jeweled Gauntlet on Garen, Infernal Conduit on Twitch, It's Killing Time on Heimerdinger, and Cruelty on Thresh.
+
+---
+
+## v1.5.1-beta — 2026-12-14 (LoL Patch 26.23)
+
+**Ethereal Weapon & Heartsteel Synergy Overhaul, Cleaner Shop Adaptation, and HUD Polish**
+
+Full Illustrated Patch Notes: [livebuilds.lol/patch-notes/v1.5.1-beta/](https://livebuilds.lol/patch-notes/v1.5.1-beta/) · LoL Patch Sync: [livebuilds.lol/lol-patch/26-23/](https://livebuilds.lol/lol-patch/26-23/) · Augments: [livebuilds.lol/augments/](https://livebuilds.lol/augments/)
+
+- **Improved:** Ethereal Weapon now recognizes ability-triggered Heartsteel, Titanic Hydra, Rylai's, and Riftmaker synergies while avoiding low-uptime Spellblade traps on toggle-ability champions.
+- **Improved:** Augment card ratings now surface Ethereal Weapon as a top pick for continuous damage-over-time and aura kits.
+- **Fixed:** Stopped non-healing tanks with Riftmaker from falsely forcing late-game anti-heal detours, and prevented Tear upgrades like Muramana from triggering false Lethality pivots.
+- **Fixed:** Reduced redundant late-game shop refreshes on final-slot builds and smoothed locked HUD resizing.
+
+---
+
 ## v1.5.0-beta — 2026-12-13 (LoL Patch 16.24)
 
 **Patch 26.24 Augment Intelligence, Hard Trap Vetoes, Exodia Bridges, and 5.00 AS Cap Fix**
