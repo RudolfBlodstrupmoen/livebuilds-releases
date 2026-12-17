@@ -4,6 +4,19 @@ Official Website: [https://livebuilds.lol](https://livebuilds.lol) · Web Patch 
 
 ---
 
+## v1.6.6-beta — 2026-12-16 (LoL Patch 26.23)
+
+**Sharper Tank Build Stability, Faster Augment Detection, and 18-Language Polish**
+
+Full Illustrated Patch Notes: [livebuilds.lol/patch-notes/v1.6.6-beta/](https://livebuilds.lol/patch-notes/v1.6.6-beta/) · LoL Patch Sync: [livebuilds.lol/lol-patch/26-23/](https://livebuilds.lol/lol-patch/26-23/) · Augments: [livebuilds.lol/augments/](https://livebuilds.lol/augments/)
+
+- **Fixed:** Prevented false AP build overrides when buying components of planned hybrid or tank items on locked frontline builds.
+- **Improved:** Faster augment offer wake-up after deaths and self-healing pre-warm recovery when an augment is picked quickly.
+- **Fixed:** Eliminated stale augment rollback checks from earlier rounds and refreshed live enemy armor and magic-resist item counts in match summaries.
+- **Improved:** Completed a full 18-language localization polish, separating Norwegian Bokmal and Nynorsk with authentic regional League terminology.
+
+---
+
 ## v1.6.4-beta — 2026-12-16 (LoL Patch 26.23)
 
 **Cleaner Per-Match Diagnostics and Reduced Local Disk Footprint**
